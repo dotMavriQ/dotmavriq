@@ -24,8 +24,11 @@ It started early: a Compaq Presario 486 before preschool, games in Mark Overmars
 
 * [**TEAL**](https://github.com/dotMavriQ/teal): a self-hosted Laravel app for tracking all the media you consume: movies, books, comics, games and more.
 * **Luzzle**: a pocket-knife productivity app built on the TanStack.
-* [**Preeklampsi.se**](https://preeklampsi.se): a part-time project.
 * Open-source tools I wish existed, plus a soft spot for anything written in Lua.
+
+### Beyond work
+
+In my free time I volunteer my skills to charities, building and maintaining the web presence that lets them focus on their cause, and I contribute to openSUSE wherever I can.
 
 ---
 
