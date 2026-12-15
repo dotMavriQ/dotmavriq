@@ -2,34 +2,16 @@
 
 # Jonatan Jansson
 
-**Marketing Engineer at Werbas KSR GmbH · Full-Stack · CMS · DevOps**
+**Marketing Engineer at Werbas KSR GmbH**
+
+I build and run the websites businesses rely on to sell. For more than ten years that has meant CMS platforms, the MarTech wired into them and the infrastructure underneath, from first commit to production and everything after.
+
+At Werbas KSR I own the technical side of marketing: the company website and its WordPress platform, custom plugins, landing pages, release tooling, and tracking across Google Tag Manager, GA4 and Google Ads.
+
+Outside work I build the tools I wish existed, like [**TEAL**](https://github.com/dotMavriQ/teal), a self-hosted tracker for everything you watch, read and play. I also volunteer my skills to charities and contribute to openSUSE.
+
+Swedish, based in Portugal, happiest in a terminal. More on [my blog](https://blog.dotmavriq.life).
 
 [![Skills](https://skillicons.dev/icons?i=git,ts,js,astro,css,html,nginx,docker,wordpress,linux,react,cypress,mysql,tailwind,lua,obsidian,bash,php,fediverse,githubactions,nodejs,postgres,bun,neovim,cloudflare,py,laravel&perline=9)](https://skillicons.dev)
-
----
-
-### About
-
-Swedish software engineer based in Portugal, with more than a decade in web development. I specialise in building, tailoring, maintaining and securing CMS platforms and the MarTech stacks around them, from small businesses to enterprise clients. I also write scripts and middleware, manage infrastructure as code, and do most of my work in the terminal.
-
-I do my best work in cross-functional teams where I can own a problem and find the right solution within real constraints.
-
-It started early: a Compaq Presario 486 before preschool, games in Mark Overmars' GameMaker at eight, websites soon after, and Linux at sixteen.
-
-### Now
-
-**Marketing Engineer at Werbas KSR GmbH.** I own the technical side of marketing: the company website and its WordPress platform, custom plugins, landing pages, release tooling, and the tracking and analytics stack (Google Tag Manager, GA4, Google Ads).
-
-### Projects
-
-* [**TEAL**](https://github.com/dotMavriQ/teal): a self-hosted Laravel app for tracking all the media you consume: movies, books, comics, games and more.
-* **Luzzle**: a pocket-knife productivity app built on the TanStack.
-* Open-source tools I wish existed, plus a soft spot for anything written in Lua.
-
-### Beyond work
-
-In my free time I volunteer my skills to charities, building and maintaining the web presence that lets them focus on their cause, and I contribute to openSUSE wherever I can.
-
----
 
 <sub>powered by 🍵 and curiosity</sub>
