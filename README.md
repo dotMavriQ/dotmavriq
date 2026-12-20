@@ -1,17 +1,19 @@
-<a href="https://blog.dotmavriq.life" target="_blank"><img src="apple-touch-icon.png" alt="dotMavriQ" width="120" align="right" /></a>
+<a href="https://dotmavriq.life"><img src="apple-touch-icon.png" alt="dotMavriQ" width="120" align="right" /></a>
 
 # Jonatan Jansson
 
-**Marketing Engineer at Werbas KSR GmbH**
+I'm Jonatan, a Marketing Engineer by trade. I grew up in Lidköping, a small town in Sweden, and I live in Portugal.
 
-I build and run the websites businesses rely on to sell. For more than ten years that has meant CMS platforms, the MarTech wired into them and the infrastructure underneath, from first commit to production and everything after.
+I've spent more than a decade building websites and connecting them to the systems marketing and sales teams use every day. I've built enterprise sites and online shops on PHP platforms including WordPress, WooCommerce and Magento. On the CRM side, I've built HubSpot integrations and set up single sign-on.
 
-At Werbas KSR I own the technical side of marketing: the company website and its WordPress platform, custom plugins, landing pages, release tooling, and tracking across Google Tag Manager, GA4 and Google Ads.
+In consulting, I worked directly with more than 50 clients, from the first conversation about what they needed through launch and ongoing support. I'm as comfortable talking through a brief with a client and planning the work in Jira as I am writing the code. At Nordhealth, I looked after 11 sites across several markets and replaced manual releases with automated deployments that kept the sites online.
 
-Outside work I build the tools I wish existed, like [**TEAL**](https://github.com/dotMavriQ/teal), a self-hosted tracker for everything you watch, read and play. I also volunteer my skills to charities and contribute to openSUSE.
+## After hours
 
-Swedish, based in Portugal, happiest in a terminal. More on [my blog](https://blog.dotmavriq.life).
+I'm a Linux enthusiast with a soft spot for openSUSE and a habit of tinkering with my Wayland desktop. When a new version of kanshi, the tool I use to manage my monitors, needed a library that openSUSE didn't ship, I packaged it. I now [maintain vali in openSUSE's Wayland project](https://build.opensuse.org/users/dotmavriq).
 
-[![Skills](https://skillicons.dev/icons?i=git,ts,js,astro,css,html,nginx,docker,wordpress,linux,react,cypress,mysql,tailwind,lua,obsidian,bash,php,fediverse,githubactions,nodejs,postgres,bun,neovim,cloudflare,py,laravel&perline=9)](https://skillicons.dev)
+If you maintain an open source project and could use a hand with packaging, testing or your website, feel free to [get in touch](https://dotmavriq.life/contact).
 
-<sub>powered by 🍵 and curiosity</sub>
+I run [my site](https://dotmavriq.life) on [LagomCMS](https://github.com/dotMavriQ/LagomCMS), a CMS I wrote in Rust. At home, we use [Hantera](https://github.com/dotMavriQ/Hantera) for chores and shopping lists. After years of writing PHP, I'm using Hantera to see how much of my Laravel experience carries over to [Laravel for Rust](https://github.com/laravel/rust-framework).
+
+<sub>I also write JavaScript, TypeScript, Python, Bash and SQL. Lua is a particular favourite, especially for customising my desktop.</sub>
