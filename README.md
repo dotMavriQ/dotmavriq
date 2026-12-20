@@ -6,7 +6,7 @@ I'm Jonatan, a Marketing Engineer by trade. I grew up in Lidköping, a small tow
 
 I've spent more than a decade building websites and connecting them to the systems marketing and sales teams use every day. I've built enterprise sites and online shops on PHP platforms including WordPress, WooCommerce and Magento. On the CRM side, I've built HubSpot integrations and set up single sign-on.
 
-In consulting, I worked directly with more than 50 clients, from the first conversation about what they needed through launch and ongoing support. I'm as comfortable talking through a brief with a client and planning the work in Jira as I am writing the code. At Nordhealth, I looked after 11 sites across several markets and replaced manual releases with automated deployments that kept the sites online.
+In consulting, I worked directly with more than 50 clients, from the first conversation about what they needed through launch and ongoing support. I'm as comfortable talking through a brief with a client and planning the work in Jira/Linear etc as I am identifying what ought to be done and then writing the actual code. At Nordhealth, I looked after 11 sites across several markets and replaced manual releases with automated deployments that kept the sites online.
 
 ## After hours
 
